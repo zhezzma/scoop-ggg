@@ -5,7 +5,7 @@
     "license": "AGPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/OliverWalker1122/Cabin/releases/download/v$version/Cabin.Setup.$version.exe#/dl.7z",
+            "url": "https://github.com/OliverWalker1122/Cabin/releases/download/v0.19.2/Cabin.Setup.0.19.2.exe#/dl.7z",
             "hash": "2f21e6688b8ba56492a1a2ff944830339a7d68e881918ebdc9843b605cb03d79",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\""
         }
