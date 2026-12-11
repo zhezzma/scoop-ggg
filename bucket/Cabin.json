@@ -1,0 +1,35 @@
+{
+    "version": "0.19.2",
+    "description": "An open-source, local-first browser for isolated account profiles and AI-assisted workflows.",
+    "homepage": "https://github.com/OliverWalker1122/Cabin",
+    "license": "AGPL-3.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/OliverWalker1122/Cabin/releases/download/v$version/Cabin.Setup.$version.exe#/dl.7z",
+            "hash": "2f21e6688b8ba56492a1a2ff944830339a7d68e881918ebdc9843b605cb03d79",
+            "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\""
+        }
+    },
+    "post_install": "Remove-Item \"$dir\\`$*\", \"$dir\\Uninstall*\" -Recurse -Force",
+    "bin": "Cabin.exe",
+    "shortcuts": [
+        [
+            "Cabin.exe",
+            "Cabin"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/OliverWalker1122/Cabin"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/OliverWalker1122/Cabin/releases/download/v$version/Cabin.Setup.$version.exe#/dl.7z",
+                "hash": {
+                    "url": "https://github.com/OliverWalker1122/Cabin/releases/download/v$version/SHA256SUMS.txt",
+                    "regex": "([a-fA-F0-9]{64})\\s+Cabin.Setup.$version.exe"
+                }
+            }
+        }
+    }
+}
