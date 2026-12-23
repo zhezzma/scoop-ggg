@@ -1,10 +1,10 @@
 {
     "homepage": "https://github.com/Greedeks/GTweak",
     "description": "Portable Tool for an Ideal Windows Setup. Includes Windows activation, disabling telemetry, system optimization, and various tweaks.",
-    "version": "5.5.8",
+    "version": "5.5.9",
     "license": "BSD-3-Clause",
-    "url": "https://github.com/Greedeks/GTweak/releases/download/5.5.8/GTweak.zip",
-    "hash": "6e0ebf695cbeecb6b23eaf6bbdd9333c7d56dd786a351877af50b5a9486e6689",
+    "url": "https://github.com/Greedeks/GTweak/releases/download/5.5.9/GTweak.zip",
+    "hash": "c9c49493ce9e786ba1a1471a645884596ad9955d2c5f9b123c564252f5d52da7",
     "bin": "GTweak.exe",
     "shortcuts": [
         [
